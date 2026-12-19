@@ -14,7 +14,7 @@ pub const fd: c.fd_t = 3;
 // arguments and environment against the running kernel's limit.
 const arg_max = 1024 * 1024;
 const env_header_size = @sizeOf(u32);
-const launch_timeout_ms = 2000;
+const launch_timeout_ms = 0;
 
 const Report = [2]u16;
 const ReportKind = enum(u16) { ready, channel, tty, exec };
